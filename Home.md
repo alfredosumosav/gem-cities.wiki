@@ -2,7 +2,7 @@ Welcome to the Gem Cities wiki! :)
 
 # Gem Cities Design Documents
 
-[Gem Cities Live](#)
+[Gem Cities Live](https://alfredosumosav.github.io/gem-cities/dist/index.html)
 - [Background](https://github.com/alfredosumosav/gem-cities/wiki/Background)
 - [Functionality and MVP](https://github.com/alfredosumosav/gem-cities/wiki/Functionality-&-MVP)
 - [Wireframes](https://github.com/alfredosumosav/gem-cities/wiki/wireframes)
